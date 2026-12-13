@@ -51,7 +51,7 @@
 - **Feature Design & Implementation**: Review and refine AI-generated web prototypes, then guide implementation through iteration.
 - **Multiplayer & Networking**: Implemented code-based session host/join flow, port-conflict-resistant hosting, and dynamic room switching.
 - **UI/UX Overhaul**: Built full Traditional Chinese (zh-TW) localization, a redesigned pause menu with quick actions, and multi-point waypoint routing.
-- **Vehicle Logic & Compatibility**: Fixed legacy HOF destinations, rear-door controls, staged ignition, and added AI bus handover *(in review)*.
+- **Vehicle Logic & Compatibility**: Fixed legacy HOF destinations, rear-door controls, staged ignition.
 
 <div align="center">
 
